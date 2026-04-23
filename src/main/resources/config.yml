@@ -1,0 +1,8 @@
+world:
+
+spawn:
+
+arena:
+  reset-timer: 1200
+  combat-timer: 15
+  height-limit:

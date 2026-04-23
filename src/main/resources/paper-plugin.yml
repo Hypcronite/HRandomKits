@@ -1,0 +1,15 @@
+name: HRandomKits
+version: '0.1'
+main: me.hypcronite.hRandomKits.Plugin
+api-version: '1.21'
+prefix: HRandomKits
+authors: [ Hypcronite ]
+description: Implements RandomKits game.
+bootstrapper: me.hypcronite.hRandomKits.Bootstrap
+permissions:
+  hrandomkits.kit:
+    description: Allows the player to equip a fresh kit.
+    default: op
+  hrandomkits.admin:
+    description: Administration permissions for HRandomKits.
+    default: op
